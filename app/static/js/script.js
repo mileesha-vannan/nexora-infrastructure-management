@@ -129,9 +129,30 @@ async function fetchSystemInformation() {
 
         const updatedElement = document.getElementById("lastUpdated");
 
+	const hostnameElement =
+            document.getElementById("hostnameValue");
+
+	const pythonVersionElement =
+	    document.getElementById("pythonVersionValue");
+
+	const cpuCoresElement =
+	    document.getElementById("cpuCoresValue");
+
         if (osElement) {
             osElement.textContent = data.platform;
         }
+
+	if (hostnameElement) {
+	    hostnameElement.textContent = data.hostname;
+	}
+
+	if (pythonVersionElement) {
+	    pythonVersionElement.textContent = data.python_version;
+	}
+
+	if (cpuCoresElement) {
+	    cpuCoresElement.textContent = data.logical_cpu_count;
+	}
 
         if (uptimeElement) {
             uptimeElement.textContent = formatUptime(
