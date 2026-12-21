@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Private environment configuration
+config/nexora.env
+
+# Log files
+*.log
+logs/
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+
+# Testing cache
+.pytest_cache/
