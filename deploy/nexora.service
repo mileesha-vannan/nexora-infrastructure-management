@@ -1,0 +1,30 @@
+
+[Unit]
+Description=Nexora Technologies Web Application
+After=network.target
+
+[Service]
+Type=simple
+
+User=nexora
+Group=nexora
+
+WorkingDirectory=/opt/nexora
+
+EnvironmentFile=/etc/nexora/nexora.env
+Environment="NEXORA_ENV_FILE=/etc/nexora/nexora.env"
+
+ExecStart=/opt/nexora/venv/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 --access-logfile - --error-logfile - app.app:app
+
+Restart=on-failure
+RestartSec=5
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+ReadWritePaths=/opt/nexora/logs /var/log/nexora
+
+[Install]
+WantedBy=multi-user.target
