@@ -109,6 +109,36 @@ async function fetchSystemInformation() {
 
         const data = await response.json();
 
+// ==========================================
+// RESOURCE THRESHOLD ALERTS
+// ==========================================
+
+const resourceAlert = document.getElementById("resourceAlert");
+
+if (resourceAlert) {
+
+    const warnings = Array.isArray(data.resource_warnings)
+        ? data.resource_warnings
+        : [];
+
+    if (warnings.length > 0) {
+
+        resourceAlert.textContent =
+            "Resource warnings: " + warnings.join("; ");
+
+        resourceAlert.classList.add("warning");
+
+    } else {
+
+        resourceAlert.textContent =
+            "All server resources are within configured thresholds.";
+
+        resourceAlert.classList.remove("warning");
+
+    }
+
+}
+
         updateMetric("cpuValue", "cpuBar", data.cpu_percent);
 
         updateMetric(

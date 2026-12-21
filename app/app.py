@@ -138,6 +138,29 @@ def system_information():
 
     uptime = int(time.time() - psutil.boot_time())
 
+    # Resource monitoring thresholds
+    cpu_threshold = float(os.getenv("CPU_THRESHOLD", "80"))
+
+    memory_threshold = float(os.getenv("MEMORY_THRESHOLD", "80"))
+
+    disk_threshold = float(os.getenv("DISK_THRESHOLD", "80"))
+
+    # Identify resource warnings
+    resource_warnings = []
+
+    if cpu_usage >= cpu_threshold:
+        resource_warnings.append("CPU usage is high")
+
+    if memory.percent >= memory_threshold:
+        resource_warnings.append("Memory usage is high")
+
+    if disk.percent >= disk_threshold:
+        resource_warnings.append("Disk usage is high")
+
+    resource_status = (
+        "warning" if resource_warnings else "healthy"
+    )
+
     return jsonify({
 
         "cpu_percent": cpu_usage,
@@ -155,6 +178,10 @@ def system_information():
         "logical_cpu_count": psutil.cpu_count(logical=True),
 
         "uptime_seconds": uptime,
+
+        "resource_status": resource_status,
+
+        "resource_warnings": resource_warnings,
 
         "timestamp": datetime.now(
             timezone.utc
