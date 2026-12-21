@@ -923,3 +923,22 @@ a {
         font-size: 30px;
     }
 }
+
+/* RESOURCE THRESHOLD ALERTS */
+
+.resource-alert {
+    background: #eaf8f1;
+    color: #15966b;
+    border: 1px solid #bce8d3;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 22px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.resource-alert.warning {
+    background: #fff5e5;
+    color: #a65b00;
+    border-color: #f2d29b;
+}
