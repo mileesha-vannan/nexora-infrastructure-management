@@ -1,0 +1,93 @@
+
+{% extends "base.html" %}
+
+{% block title %}Contact Us | Nexora Technologies{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">LET'S CONNECT</span>
+        <h1>Get in <span>Touch</span></h1>
+        <p>
+            Have a question or a project idea?
+            We would love to hear from you.
+        </p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container contact-layout">
+
+        <div class="contact-intro">
+
+            <span class="eyebrow">CONTACT NEXORA</span>
+
+            <h2>
+                Let's create
+                something meaningful.
+            </h2>
+
+            <p>
+                Whether you are exploring a new digital
+                project or looking for technology solutions,
+                get in touch with our team.
+            </p>
+
+            <div class="contact-information">
+
+                <div class="contact-item">
+                    <span class="contact-icon">✉</span>
+                    <div>
+                        <small>Email</small>
+                        <strong>{{ company_email }}</strong>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">⌖</span>
+                    <div>
+                        <small>Location</small>
+                        <strong>{{ company_location }}</strong>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">◷</span>
+                    <div>
+                        <small>Business Hours</small>
+                        <strong>Monday – Friday, 9 AM – 6 PM</strong>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="contact-card">
+
+            <span class="eyebrow">NEXORA TECHNOLOGIES</span>
+
+            <h3>Technology that moves business forward.</h3>
+
+            <p>
+                Explore our services and discover how
+                technology can support your goals.
+            </p>
+
+            <a href="mailto:{{ company_email }}"
+               class="btn btn-primary">
+                Email Our Team →
+            </a>
+
+            <div class="contact-note">
+                This is a demonstration contact page
+                for an academic project.
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

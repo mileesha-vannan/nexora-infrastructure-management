@@ -1,0 +1,120 @@
+
+{% extends "base.html" %}
+
+{% block title %}Our Services | Nexora Technologies{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">WHAT WE OFFER</span>
+        <h1>Solutions built for <span>tomorrow.</span></h1>
+        <p>
+            Combining creativity, engineering and technology
+            to help businesses move forward.
+        </p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">OUR EXPERTISE</span>
+            <h2>Technology Services</h2>
+            <p>
+                Our services support businesses at every
+                stage of their digital journey.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card service-large">
+                <span class="service-icon">⌘</span>
+                <span class="service-number">01</span>
+                <h3>Web Development</h3>
+                <p>
+                    We build responsive websites and modern
+                    web applications focused on usability,
+                    performance and scalability.
+                </p>
+                <ul>
+                    <li>Business websites</li>
+                    <li>Custom web applications</li>
+                    <li>Frontend and backend development</li>
+                    <li>Website maintenance</li>
+                </ul>
+            </article>
+
+            <article class="service-card service-large">
+                <span class="service-icon">☁</span>
+                <span class="service-number">02</span>
+                <h3>Cloud & DevOps</h3>
+                <p>
+                    We help businesses deploy applications,
+                    manage infrastructure and improve
+                    software delivery workflows.
+                </p>
+                <ul>
+                    <li>Application deployment</li>
+                    <li>Server configuration</li>
+                    <li>Infrastructure monitoring</li>
+                    <li>Automation and CI/CD concepts</li>
+                </ul>
+            </article>
+
+            <article class="service-card service-large">
+                <span class="service-icon">✧</span>
+                <span class="service-number">03</span>
+                <h3>AI & Automation</h3>
+                <p>
+                    We explore intelligent technology
+                    to simplify repetitive processes
+                    and support better decision-making.
+                </p>
+                <ul>
+                    <li>AI-powered applications</li>
+                    <li>Workflow automation</li>
+                    <li>Data-driven solutions</li>
+                    <li>Intelligent system integration</li>
+                </ul>
+            </article>
+
+            <article class="service-card service-large">
+                <span class="service-icon">⬡</span>
+                <span class="service-number">04</span>
+                <h3>IT Consulting</h3>
+                <p>
+                    We help organizations plan and
+                    improve their technology environments
+                    through practical IT solutions.
+                </p>
+                <ul>
+                    <li>Technology planning</li>
+                    <li>Infrastructure assessment</li>
+                    <li>Digital transformation</li>
+                    <li>Technical guidance</li>
+                </ul>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container cta-content">
+        <span class="eyebrow">LET'S WORK TOGETHER</span>
+        <h2>Have a project in mind?</h2>
+        <p>
+            Let's explore how technology can help
+            bring your next idea to life.
+        </p>
+        <a href="{{ url_for('contact') }}"
+           class="btn btn-light">
+            Contact Our Team →
+        </a>
+    </div>
+</section>
+
+{% endblock %}

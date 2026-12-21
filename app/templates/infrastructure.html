@@ -1,0 +1,161 @@
+
+{% extends "base.html" %}
+
+{% block title %}Infrastructure | Nexora Technologies{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">NEXORA CONTROL CENTER</span>
+        <h1>Infrastructure <span>Overview</span></h1>
+        <p>
+            Monitor server resources and application health
+            through our infrastructure dashboard.
+        </p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+
+        <div class="dashboard-heading">
+            <div>
+                <span class="eyebrow">SYSTEM MONITORING</span>
+                <h2>Server Performance</h2>
+                <p>
+                    Live resource information from the
+                    Nexora application server.
+                </p>
+            </div>
+
+            <div class="status-indicator">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="systemStatus">Checking status...</span>
+            </div>
+        </div>
+
+        <div class="metric-grid">
+
+            <article class="metric-card">
+                <div class="metric-heading">
+                    <span>CPU Usage</span>
+                    <span class="metric-icon">◉</span>
+                </div>
+                <strong id="cpuValue">--%</strong>
+                <div class="progress-track">
+                    <div class="progress-fill"
+                         id="cpuBar"
+                         style="width: 0%">
+                    </div>
+                </div>
+                <small>Current processor utilization</small>
+            </article>
+
+            <article class="metric-card">
+                <div class="metric-heading">
+                    <span>Memory Usage</span>
+                    <span class="metric-icon">▤</span>
+                </div>
+                <strong id="memoryValue">--%</strong>
+                <div class="progress-track">
+                    <div class="progress-fill"
+                         id="memoryBar"
+                         style="width: 0%">
+                    </div>
+                </div>
+                <small>Current RAM utilization</small>
+            </article>
+
+            <article class="metric-card">
+                <div class="metric-heading">
+                    <span>Disk Usage</span>
+                    <span class="metric-icon">▣</span>
+                </div>
+                <strong id="diskValue">--%</strong>
+                <div class="progress-track">
+                    <div class="progress-fill"
+                         id="diskBar"
+                         style="width: 0%">
+                    </div>
+                </div>
+                <small>Root filesystem utilization</small>
+            </article>
+
+        </div>
+
+        <div class="system-details">
+
+            <div class="details-heading">
+                <div>
+                    <span class="eyebrow">SERVER INFORMATION</span>
+                    <h3>System Details</h3>
+                </div>
+                <span class="live-label">LIVE DATA</span>
+            </div>
+
+            <div class="details-grid">
+
+                <div class="detail-item">
+                    <span>Operating System</span>
+                    <strong id="osValue">Loading...</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Server Uptime</span>
+                    <strong id="uptimeValue">Loading...</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Application</span>
+                    <strong>Nexora Technologies</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Monitoring Endpoint</span>
+                    <strong>/api/system</strong>
+                </div>
+
+            </div>
+
+            <div class="dashboard-footer">
+                <span id="lastUpdated">
+                    Waiting for first update...
+                </span>
+
+                <button class="refresh-button"
+                        id="refreshButton"
+                        type="button">
+                    ↻ Refresh Data
+                </button>
+            </div>
+
+        </div>
+
+        <div class="system-details health-panel">
+
+            <div class="details-heading">
+                <div>
+                    <span class="eyebrow">APPLICATION MONITORING</span>
+                    <h3>Application Health</h3>
+                </div>
+                <span id="healthBadge" class="health-badge">
+                    CHECKING
+                </span>
+            </div>
+
+            <p id="healthMessage">
+                Checking the application health endpoint...
+            </p>
+
+            <div class="health-endpoint">
+                <span>Health endpoint</span>
+                <code>/health</code>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

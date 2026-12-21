@@ -1,0 +1,183 @@
+
+{% extends "base.html" %}
+
+{% block title %}Home | Nexora Technologies{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <span class="eyebrow">
+                INNOVATION MEETS TECHNOLOGY
+            </span>
+
+            <h1>
+                Building a smarter
+                <span>digital future.</span>
+            </h1>
+
+            <p>
+                We help businesses transform their ideas into
+                powerful digital experiences through software,
+                artificial intelligence and modern technology.
+            </p>
+
+            <div class="hero-actions">
+                <a href="{{ url_for('services') }}"
+                   class="btn btn-primary">
+                    Explore Our Services →
+                </a>
+
+                <a href="{{ url_for('about') }}"
+                   class="btn btn-outline">
+                    Discover Nexora
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-card">
+
+                <span class="visual-icon">✦</span>
+
+                <p>THE FUTURE IS DIGITAL</p>
+
+                <h2>Ideas into Innovation.</h2>
+
+                <div class="visual-line"></div>
+
+                <div class="visual-tags">
+                    <span>AI</span>
+                    <span>Cloud</span>
+                    <span>Software</span>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="company-intro section-padding">
+
+    <div class="container">
+
+        <span class="eyebrow">WHO WE ARE</span>
+
+        <h2>
+            Technology that moves
+            <span>business forward.</span>
+        </h2>
+
+        <p class="section-description">
+            Nexora Technologies is a Mumbai-based technology
+            company focused on building innovative software,
+            intelligent automation and reliable digital
+            infrastructure for modern businesses.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="services-preview section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">WHAT WE DO</span>
+
+            <h2>Our Areas of Expertise</h2>
+
+            <p>
+                We combine technology and creativity
+                to build meaningful digital solutions.
+            </p>
+
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <span class="service-icon">⌘</span>
+                <h3>Web Development</h3>
+                <p>
+                    Modern websites and scalable web
+                    applications designed for businesses.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-icon">☁</span>
+                <h3>Cloud & DevOps</h3>
+                <p>
+                    Infrastructure management, application
+                    deployment and reliable cloud systems.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-icon">✧</span>
+                <h3>AI & Automation</h3>
+                <p>
+                    Intelligent applications and automation
+                    that improve business processes.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-icon">⬡</span>
+                <h3>IT Consulting</h3>
+                <p>
+                    Strategic technology solutions and
+                    infrastructure planning for organizations.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="center-action">
+            <a href="{{ url_for('services') }}"
+               class="btn btn-primary">
+                View All Services →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="cta-section">
+
+    <div class="container cta-content">
+
+        <span class="eyebrow">LET'S BUILD SOMETHING GREAT</span>
+
+        <h2>
+            Ready to take your business
+            into the digital future?
+        </h2>
+
+        <p>
+            Discover how Nexora Technologies can help
+            bring your ideas to life.
+        </p>
+
+        <a href="{{ url_for('contact') }}"
+           class="btn btn-light">
+            Get in Touch →
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
