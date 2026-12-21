@@ -1,1 +1,6 @@
-Nexora release status: PRODUCTION
+Nexora Technologies – Release Notes
+
+Release Status: PRODUCTION
+
+The development and production changes have been reviewed.
+The conflict has been resolved successfully.
