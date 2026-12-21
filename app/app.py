@@ -148,6 +148,12 @@ def system_information():
 
         "platform": platform.system(),
 
+        "hostname": platform.node(),
+
+        "python_version": platform.python_version(),
+
+        "logical_cpu_count": psutil.cpu_count(logical=True),
+
         "uptime_seconds": uptime,
 
         "timestamp": datetime.now(
